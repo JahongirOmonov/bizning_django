@@ -1,0 +1,11 @@
+button {
+    border: 2px solid red
+}
+button:hover {
+    background-color: lime;
+    transition: all 10s ease-out;
+}
+
+.tovuq {
+    color: yellow;
+}
